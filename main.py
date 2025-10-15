@@ -8,19 +8,11 @@ from typing import Dict, List, Optional, Tuple
 
 # /C:/Users/Administrator/Documents/DEV/Coffe_Chatbot/main.py
 """
-CLI Coffee Shop chatbot (user-friendly, tidy, and slightly fancy).
-
-Highlights:
-- Cross-platform clear screen.
-- Consistent input handling with validation and helpful prompts.
-- Non-recursive re-prompting (no stack growth).
-- Friendly greeting, random phrases, order summary and confirmation.
-- Optional ANSI colors (auto-disabled if not supported).
-- Type hints and docstrings for readability.
+CLI Coffee Shop - a simple interactive terminal app.
 
 Run:
   python main.py
-Exit any time:
+Quit any time:
   Type 'q' or 'quit' at a prompt.
 """
 
@@ -135,7 +127,7 @@ def ask_choice(question: str, choices: List[Choice], allow_quit: bool = True) ->
 
 # ---------- Order flow ----------
 def welcome_coffee() -> None:
-    header("Welcome to the AI Coffee Shop ☕")
+    header("Welcome to the CLI Coffee Shop ☕")
     name = input("How should we call you? ").strip() or "Guest"
     print(f"Nice to meet you, {color(name, C['bold'])}! Let's brew something special.")
     pause(PAUSE_MED)

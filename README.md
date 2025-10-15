@@ -1,4 +1,4 @@
-# AI Coffee Shop (CLI)
+# Coffee Shop (CLI)
 
 A friendly terminal-based coffee shop chatbot. It guides you through choosing a size, drink, optional milk, and confirms your order.
 
@@ -9,10 +9,13 @@ A friendly terminal-based coffee shop chatbot. It guides you through choosing a 
 Entry point: [main.py](main.py), main flow: [`welcome_coffee`](main.py)
 
 ## Requirements
+
 - Python 3.8+
 
 ## Run
+
 - Start the app:
+
 ```sh
 python main.py
 ```
@@ -22,6 +25,7 @@ python main.py
 Optional: create and activate a virtual environment.
 
 macOS/Linux:
+
 ```sh
 python3 -m venv .venv
 source .venv/bin/activate
@@ -29,6 +33,7 @@ python3 main.py
 ```
 
 Windows (PowerShell):
+
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
@@ -36,6 +41,7 @@ python .\main.py
 ```
 
 ## Project Structure
+
 ```text
 Coffe_Chatbot/
 ├─ main.py
@@ -46,5 +52,6 @@ Coffe_Chatbot/
 ```
 
 ## Notes
+
 - Colors: Automatically enabled when supported; otherwise plain text is used.
 - On launch, you’ll be asked your name, then guided through size, drink, and milk (for lattes), followed by a clear summary and confirmation.
